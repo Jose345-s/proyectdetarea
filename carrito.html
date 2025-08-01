@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .product-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .remove-btn {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+            border-radius: 3px;
+        }
+
+        #checkout-container {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 2px solid #333;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="lista-tareas.html">Lista de Tareas</a></li>
+                <li><a href="trivia.html">Trivia</a></li>
+                <li><a href="carrito.html">Carrito de Compras</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Tienda de Productos</h2>
+
+        <h3>Productos Disponibles</h3>
+        <ul id="product-list"></ul>
+        
+        <hr>
+
+        <h2>Carrito de Compras</h2>
+        <ul id="cart-list"></ul>
+        <p>Total: $<span id="cart-total">0.00</span></p>
+        <p id="discount-message"></p>
+
+        <button id="checkout-btn">Proceder a Pagar</button>
+
+        <div id="checkout-container" style="display: none;">
+            <h3>Datos de Pago</h3>
+            <form id="payment-form">
+                <label for="card-number">Número de Tarjeta:</label>
+                <input type="text" id="card-number" required>
+                <label for="card-name">Nombre en la Tarjeta:</label>
+                <input type="text" id="card-name" required>
+                <button type="submit">Confirmar Pago</button>
+            </form>
+            <div id="confirmation-message" style="display: none;"></div>
+        </div>
+    </main>
+    <script src="carrito.js"></script>
+</body>
+</html>

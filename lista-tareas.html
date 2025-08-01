@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tareas</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .task-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+        }
+
+        .task-item.completed span {
+            text-decoration: line-through;
+            color: #888;
+        }
+
+        .delete-btn {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+            border-radius: 3px;
+        }
+
+        .edit-input {
+            width: 80%;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="lista-tareas.html">Lista de Tareas</a></li>
+                <li><a href="trivia.html">Trivia</a></li>
+                <li><a href="carrito.html">Carrito de Compras</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Lista de Tareas</h2>
+        <input type="text" id="task-input" placeholder="Añadir nueva tarea...">
+        <button id="add-task-btn">Añadir Tarea</button>
+        <button id="sort-tasks-btn">Ordenar Tareas</button>
+        <input type="text" id="search-input" placeholder="Buscar tareas...">
+
+        <ul id="task-list"></ul>
+    </main>
+    <script src="lista-tareas.js"></script>
+</body>
+</html>
